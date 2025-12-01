@@ -1,0 +1,225 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(to right, darkred, #7a0000);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* NAVIGATION */
+nav {
+    background: #550000;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+.login-btn {
+    background: gold;
+    color: darkred;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+    background: white;
+    text-align: center;
+    padding: 40px;
+}
+
+/* SECTIONS */
+section {
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    border-left: 5px solid gold;
+}
+
+/* FOOTER */
+footer {
+    background: #550000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* LOGIN PAGE */
+.login-bg {
+    background: linear-gradient(to bottom, darkred, #550000);
+    height: 100vh;
+}
+
+.login-box {
+    width: 300px;
+    margin: 100px auto;
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.login-box button {
+    background: gold;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+
+    .login-box {
+        width: 90%;
+        margin-top: 50px;
+    }
+}
+
+.login-box select {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.header-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+  background: white;
+  padding: 5px;
+  border-radius: 50%;
+}
+
+/* NOTICE */
+.notice-list {
+  list-style: none;
+  padding: 0;
+}
+.notice-list li {
+  background: #fff3cd;
+  margin: 8px 0;
+  padding: 10px;
+  border-left: 5px solid gold;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* CALL BUTTON */
+.call-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: rgb(243, 255, 253);
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* REGISTRATION FORM */
+.register-form {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-left: 5px solid darkred;
+}
+
+.register-form input,
+.register-form select,
+.register-form textarea {
+  width: 95%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.register-form button {
+  background: gold;
+  color: darkred;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-weight: bold;
+}
+
+/* ADMIN PANEL */
+.admin-panel {
+  max-width: 600px;
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-left: 5px solid darkred;
+}
+
+.admin-panel h2 {
+  color: darkred;
+}
+
+.admin-panel input,
+.admin-panel textarea {
+  width: 95%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.admin-panel button {
+  background: gold;
+  color: darkred;
+  padding: 10px;
+  border: none;
+  width: 100%;
+  margin-top: 5px;
+}
+
+/* RESULTS */
+.results-box {
+  max-width: 400px;
+  margin: auto;
+  background: white;
+  padding: 20px;
+}
+
+.result-area {
+  background: #f4f4f4;
+  margin-top: 15px;
+  padding: 10px;
+}
+

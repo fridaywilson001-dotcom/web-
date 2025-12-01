@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Maria De Mattias Primary School</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+<header class="header-flex">
+  <img src="mdmlogo.png" class="logo">
+  <div>
+    <h1>MARIA DE MATTIAS PRIMARY SCHOOL</h1>
+    <p>"Education for a Future of Hope"</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#register">Register</a>
+
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+  <a href="login.html" class="login-btn">Portal Login</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero">
+  <h2>Welcome to Our School</h2>
+  <p>Kisasa B Centre, Dodoma</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <p>Maria De Mattias Primary School provides quality education with discipline and moral guidance.</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Primary Education</li>
+    <li>Online Results Checking</li>
+    <li>Download Notes</li>
+    <li>Notices and Announcements</li>
+  </ul>
+</section>
+
+<!-- NOTICE BOARD -->
+<section id="notices">
+  <h2>School Notice Board</h2>
+  <ul class="notice-list">
+    <li>📌 School opens on Monday</li>
+    <li>📌 Parents meeting on Friday</li>
+    <li>📌 Exams begin next week</li>
+  </ul>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>School Gallery</h2>
+  <div class="gallery">
+   <img src="images/photo1.jpg">
+   <img src="images/photo2.JPG">
+    <img src="images/photo3.JPG">
+    <img src="images/photo4.JPG">
+  </div>
+</section>
+
+<!-- STUDENT REGISTRATION -->
+<section id="register">
+  <h2>Student Registration</h2>
+<form class="register-form" name="register" method="POST" data-netlify="true">
+
+  <input type="hidden" name="form-name" value="register">
+
+  <input type="text" name="fullname" placeholder="Full Name" required>
+
+  <input type="date" name="dob" required>
+
+  <input type="text" name="parent" placeholder="Parent/Guardian Name" required>
+
+  <input type="tel" name="phone" placeholder="Parent Phone Number" required>
+
+  <input type="email" name="email" placeholder="Parent Email (optional)">
+
+  <select name="class" required>
+    <option value="">Select Class</option>
+    <option>Standard 1</option>
+    <option>Standard 2</option>
+    <option>Standard 3</option>
+    <option>Standard 4</option>
+    <option>Standard 5</option>
+    <option>Standard 6</option>
+    <option>Standard 7</option>
+  </select>
+
+  <textarea name="address" placeholder="Home Address" required></textarea>
+
+  <button type="submit">Submit Registration</button>
+
+</form>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><b>Address:</b> Kisasa B Centre, Dodoma</p>
+  <p><b>Phone:</b> 0757 100 888</p>
+  <p><b>Email:</b> mariademattias2003@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2025 Maria De Mattias Primary School</p>
+</footer>
+
+<a href="tel:0757100888" class="call-btn">📞</a>
+
+</body>
+</html>
